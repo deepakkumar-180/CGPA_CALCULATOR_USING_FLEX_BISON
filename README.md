@@ -2,7 +2,7 @@
 # NAME : DEEPAKKUMAR S
 # REG NO : 212225230042
 # TEAM MEMBERS :
-
+<H4>DEEPAKKUMAR S(212225230042)</H4>
 ## Aim
 To develop a menu-driven CGPA Calculator using Flex and Bison that accepts grades and credits for multiple semesters and calculates semester GPA and final CGPA.
 
