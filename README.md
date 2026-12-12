@@ -49,6 +49,9 @@ GPA = Σ (Grade Point × Credit) / Σ Credit
 **CGPA:**
 
 CGPA = Total Weighted Grade Points / Total Credits
+
+# PROGRAM
+
 # cgpa_0042.l
 ```
 %{
